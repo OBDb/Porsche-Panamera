@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211EE
+test_cases:
+- expected_values:
+    PANAMERA_P_BEFORE_THROTTLE_ACT: 1001.79688
+  response: 7E8056211EE3217
+- expected_values:
+    PANAMERA_P_BEFORE_THROTTLE_ACT: 1003.4375
+  response: 7E8056211EE322C
+- expected_values:
+    PANAMERA_P_BEFORE_THROTTLE_ACT: 1003.51562
+  response: 7E8056211EE322D
+- expected_values:
+    PANAMERA_P_BEFORE_THROTTLE_ACT: 1003.59375
+  response: 7E8056211EE322E
+- expected_values:
+    PANAMERA_P_BEFORE_THROTTLE_ACT: 1003.67188
+  response: 7E8056211EE322F

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221136
+test_cases:
+- expected_values:
+    PANAMERA_HEIGHT_CORR: 0.99108
+  response: 7E8056211363F6E
+- expected_values:
+    PANAMERA_HEIGHT_CORR: 0.99114
+  response: 7E8056211363F6F
+- expected_values:
+    PANAMERA_HEIGHT_CORR: 0.99121
+  response: 7E8056211363F70
+- expected_values:
+    PANAMERA_HEIGHT_CORR: 0.99133
+  response: 7E8056211363F72
+- expected_values:
+    PANAMERA_HEIGHT_CORR: 0.99139
+  response: 7E8056211363F73
+- expected_values:
+    PANAMERA_HEIGHT_CORR: 0.99151
+  response: 7E8056211363F75

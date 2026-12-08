@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    PANAMERA_OPEN_CAM_SHFT_ANG: 1
+  response: 7E8056210EA000A
+- expected_values:
+    PANAMERA_OPEN_CAM_SHFT_ANG: -69
+  response: 7E8056210EAFD4E
+- expected_values:
+    PANAMERA_OPEN_CAM_SHFT_ANG: -5.1
+  response: 7E8056210EAFFCD

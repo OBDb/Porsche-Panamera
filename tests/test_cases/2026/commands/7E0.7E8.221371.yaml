@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221371
+test_cases:
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_1_SPEC: -11.592
+  response: 7E805621371FA57
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_1_SPEC: -3.928
+  response: 7E805621371FE15

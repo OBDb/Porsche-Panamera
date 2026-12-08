@@ -1,0 +1,52 @@
+command_id: 713.77D.222B21|fc=1
+test_cases:
+- expected_values:
+    PANAMERA_BRAKE_P: 0.00012
+  response: |-
+    77D1009622B210ADA0A
+    77D21E6FFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 1.22411
+  response: |-
+    77D1009622B210B2A0B
+    77D2160FFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 1.22411
+  response: |-
+    77D1009622B210B2A0B
+    77D2164FFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 1.60661
+  response: |-
+    77D1009622B210B430B
+    77D215EFFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 1.60661
+  response: |-
+    77D1009622B210B430B
+    77D2160FFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 1.71371
+  response: |-
+    77D1009622B210B4A0B
+    77D2160FFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 1.88201
+  response: |-
+    77D1009622B210B550B
+    77D2160FFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 2.58581
+  response: |-
+    77D1009622B210B830B
+    77D2166FFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 2.58581
+  response: |-
+    77D1009622B210B830B
+    77D216DFFFE00000000
+- expected_values:
+    PANAMERA_BRAKE_P: 32.57361
+  response: |-
+    77D1009622B21132B13
+    77D2192FFFE00000000

@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22136D
+test_cases:
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_2_ACT: -26
+  response: 7E80562136DF980
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_2_ACT: -25.96875
+  response: 7E80562136DF982
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_2_ACT: -25.90625
+  response: 7E80562136DF986
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_2_ACT: -25.85938
+  response: 7E80562136DF989
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_2_ACT: -25.82812
+  response: 7E80562136DF98B
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_2_ACT: -25.79688
+  response: 7E80562136DF98D
+- expected_values:
+    PANAMERA_CAM_ADJ_EXH_BANK_2_ACT: -7.67188
+  response: 7E80562136DFE15

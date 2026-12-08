@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211B8
+test_cases:
+- expected_values:
+    PANAMERA_AIR_LEAKAGE: 4.8
+  response: 7E8056211B80030
+- expected_values:
+    PANAMERA_AIR_LEAKAGE: 4.9
+  response: 7E8056211B80031
+- expected_values:
+    PANAMERA_AIR_LEAKAGE: 5
+  response: 7E8056211B80032

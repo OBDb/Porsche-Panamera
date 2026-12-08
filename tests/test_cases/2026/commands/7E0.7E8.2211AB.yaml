@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211AB
+test_cases:
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 15.4
+  response: 7E8056211AB009A
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 15.8
+  response: 7E8056211AB009E
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 16
+  response: 7E8056211AB00A0
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 16.2
+  response: 7E8056211AB00A2
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 16.6
+  response: 7E8056211AB00A6
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 16.7
+  response: 7E8056211AB00A7
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 17.8
+  response: 7E8056211AB00B2
+- expected_values:
+    PANAMERA_INT_MODEL_AIR_MASS: 78.8
+  response: 7E8056211AB0314

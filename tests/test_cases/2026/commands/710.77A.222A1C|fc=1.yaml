@@ -1,0 +1,11 @@
+command_id: 710.77A.222A1C|fc=1
+test_cases:
+- expected_values:
+    PANAMERA_GEN_CURRENT: 9
+  response: 77A05622A1C0000
+- expected_values:
+    PANAMERA_GEN_CURRENT: 43.6
+  response: 77A05622A1C015A
+- expected_values:
+    PANAMERA_GEN_CURRENT: 55.6
+  response: 77A05622A1C01D2

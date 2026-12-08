@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    PANAMERA_EOT_ECM: 29.3
-  response: 7E8056211BD0BD0
+    PANAMERA_EOT_ECM: 16.8
+  response: 7E8056211BD0B53
 - expected_values:
     PANAMERA_EOT_ECM: 31
   response: 7E8056211BD0BE1

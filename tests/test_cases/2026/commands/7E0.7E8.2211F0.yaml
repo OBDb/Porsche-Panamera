@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211F0
+test_cases:
+- expected_values:
+    PANAMERA_BOOST_P_ACT: 99.96875
+  response: 7E8056211F031FC
+- expected_values:
+    PANAMERA_BOOST_P_ACT: 100.125
+  response: 7E8056211F03210
+- expected_values:
+    PANAMERA_BOOST_P_ACT: 100.21094
+  response: 7E8056211F0321B

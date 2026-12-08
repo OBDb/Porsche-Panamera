@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221021
+test_cases:
+- expected_values:
+    PANAMERA_TCM_DRAG_TQ: 498
+  response: 7E90562102101F2

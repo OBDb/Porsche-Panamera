@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22177D
+test_cases:
+- expected_values:
+    PANAMERA_OIL_P_ACT: 222
+  response: 7E80562177D08AC
+- expected_values:
+    PANAMERA_OIL_P_ACT: 235
+  response: 7E80562177D092E
+- expected_values:
+    PANAMERA_OIL_P_ACT: 236.9
+  response: 7E80562177D0941
+- expected_values:
+    PANAMERA_OIL_P_ACT: 237.9
+  response: 7E80562177D094B
+- expected_values:
+    PANAMERA_OIL_P_ACT: 239
+  response: 7E80562177D0956
+- expected_values:
+    PANAMERA_OIL_P_ACT: 240.9
+  response: 7E80562177D0969
+- expected_values:
+    PANAMERA_OIL_P_ACT: 246.8
+  response: 7E80562177D09A4

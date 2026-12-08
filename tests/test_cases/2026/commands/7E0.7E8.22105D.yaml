@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22105D
+test_cases:
+- expected_values:
+    PANAMERA_BRAKE_PEDAL_POS: 0
+  response: 7E80562105D0000
+- expected_values:
+    PANAMERA_BRAKE_PEDAL_POS: 6.00584
+  response: 7E80562105D01EC
+- expected_values:
+    PANAMERA_BRAKE_PEDAL_POS: 6.39647
+  response: 7E80562105D020C
+- expected_values:
+    PANAMERA_BRAKE_PEDAL_POS: 7.20213
+  response: 7E80562105D024E
+- expected_values:
+    PANAMERA_BRAKE_PEDAL_POS: 7.60496
+  response: 7E80562105D026F
+- expected_values:
+    PANAMERA_BRAKE_PEDAL_POS: 7.99558
+  response: 7E80562105D028F

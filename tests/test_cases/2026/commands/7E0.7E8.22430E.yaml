@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    PANAMERA_NUM_INJECTIONS: 4175
+  response: 7E80562430E104F
+- expected_values:
+    PANAMERA_NUM_INJECTIONS: 6405
+  response: 7E80562430E1905
+- expected_values:
+    PANAMERA_NUM_INJECTIONS: 8089
+  response: 7E80562430E1F99
+- expected_values:
+    PANAMERA_NUM_INJECTIONS: 9067
+  response: 7E80562430E236B
+- expected_values:
+    PANAMERA_NUM_INJECTIONS: 9939
+  response: 7E80562430E26D3
+- expected_values:
+    PANAMERA_NUM_INJECTIONS: 10881
+  response: 7E80562430E2A81
+- expected_values:
+    PANAMERA_NUM_INJECTIONS: 12057
+  response: 7E80562430E2F19

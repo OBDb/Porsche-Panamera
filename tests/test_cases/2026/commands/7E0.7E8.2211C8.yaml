@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211C8
+test_cases:
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 565.7
+  response: 7E8056211C81619
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 566
+  response: 7E8056211C8161C
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 566.8
+  response: 7E8056211C81624
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 567.9
+  response: 7E8056211C8162F
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 569
+  response: 7E8056211C8163A
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 569.2
+  response: 7E8056211C8163C
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 571.4
+  response: 7E8056211C81652
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 572.7
+  response: 7E8056211C8165F
+- expected_values:
+    PANAMERA_LOW_FUEL_P_ACT: 573.3
+  response: 7E8056211C81665

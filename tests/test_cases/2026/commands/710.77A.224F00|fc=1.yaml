@@ -1,0 +1,17 @@
+command_id: 710.77A.224F00|fc=1
+test_cases:
+- expected_values:
+    PANAMERA_GEN_V_ACT: 11.8
+  response: 77A04624F000C
+- expected_values:
+    PANAMERA_GEN_V_ACT: 11.9
+  response: 77A04624F000D
+- expected_values:
+    PANAMERA_GEN_V_ACT: 12.7
+  response: 77A04624F0015
+- expected_values:
+    PANAMERA_GEN_V_ACT: 12.8
+  response: 77A04624F0016
+- expected_values:
+    PANAMERA_GEN_V_ACT: 13
+  response: 77A04624F0018

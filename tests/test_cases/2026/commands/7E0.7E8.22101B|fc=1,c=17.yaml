@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22101B|fc=1,c=17
+test_cases:
+- expected_values:
+    PANAMERA_GENERATOR_TORQUE_REQUEST: 8.5
+  response: 7E80562101B0055
+- expected_values:
+    PANAMERA_GENERATOR_TORQUE_REQUEST: 9
+  response: 7E80562101B005A

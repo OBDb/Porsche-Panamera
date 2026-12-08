@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.222AE9
+test_cases:
+- expected_values:
+    PANAMERA_EXH_GAS_T_CALC_AFTER: 432.60496
+  response: 7E805622AE9759D
+- expected_values:
+    PANAMERA_EXH_GAS_T_CALC_AFTER: 505.12832
+  response: 7E805622AE981B3
+- expected_values:
+    PANAMERA_EXH_GAS_T_CALC_AFTER: 513.82456
+  response: 7E805622AE98326
+- expected_values:
+    PANAMERA_EXH_GAS_T_CALC_AFTER: 522.82552
+  response: 7E805622AE984A6
+- expected_values:
+    PANAMERA_EXH_GAS_T_CALC_AFTER: 533.72512
+  response: 7E805622AE98677
+- expected_values:
+    PANAMERA_EXH_GAS_T_CALC_AFTER: 538.13184
+  response: 7E805622AE98733
+- expected_values:
+    PANAMERA_EXH_GAS_T_CALC_AFTER: 539.11632
+  response: 7E805622AE9875D
