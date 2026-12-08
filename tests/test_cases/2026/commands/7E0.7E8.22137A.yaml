@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_IGN_ANG_CYL: -35.625
   response: 7E80762137A00002F17
+- expected_values:
+    PANAMERA_IGN_ANG_CYL: -35.625
+  response: 7E80762137A00003521

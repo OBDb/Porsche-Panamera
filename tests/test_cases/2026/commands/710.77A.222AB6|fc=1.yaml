@@ -16,6 +16,11 @@ test_cases:
     77A100A622AB600E000
     77A21E007FD01AAAAAA
 - expected_values:
+    PANAMERA_RANGE_V2: 246
+  response: |-
+    77A100A622AB600F600
+    77A21F607FD01AAAAAA
+- expected_values:
     PANAMERA_RANGE_V2: 248
   response: |-
     77A100A622AB600F800

@@ -21,6 +21,11 @@ test_cases:
     7B010086227C473B5E2
     7B021B013AAAAAAAAAA
 - expected_values:
+    PANAMERA_WNDSHLD_TEMP: 28.592
+  response: |-
+    7B010086227C475EF02
+    7B0215824AAAAAAAAAA
+- expected_values:
     PANAMERA_WNDSHLD_TEMP: 29.744
   response: |-
     7B010086227C4776932
@@ -45,11 +50,6 @@ test_cases:
   response: |-
     7B010086227C48528F2
     7B0210C5FAAAAAAAAAA
-- expected_values:
-    PANAMERA_WNDSHLD_TEMP: 37.808
-  response: |-
-    7B010086227C485A902
-    7B0210C5EAAAAAAAAAA
 - expected_values:
     PANAMERA_WNDSHLD_TEMP: 38.384
   response: |-

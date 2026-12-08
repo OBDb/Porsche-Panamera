@@ -10,5 +10,5 @@ test_cases:
     PANAMERA_SSB_V: 13.218
   response: 77A05622A072402
 - expected_values:
-    PANAMERA_SSB_V: 14.91
-  response: 77A05622A072A9E
+    PANAMERA_SSB_V: 15.118
+  response: 77A05622A072B6E

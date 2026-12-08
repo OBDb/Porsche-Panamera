@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PANAMERA_SSB_R: 3.2
   response: 77A04622A0E10
+- expected_values:
+    PANAMERA_SSB_R: 3.4
+  response: 77A04622A0E11

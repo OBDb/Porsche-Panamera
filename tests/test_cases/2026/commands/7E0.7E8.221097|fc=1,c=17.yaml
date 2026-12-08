@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     PANAMERA_GENERATOR_PERFORMANCE: 791.6832
   response: '7E8056210970054'
+- expected_values:
+    PANAMERA_GENERATOR_PERFORMANCE: 1046.1528
+  response: 7E805621097006F

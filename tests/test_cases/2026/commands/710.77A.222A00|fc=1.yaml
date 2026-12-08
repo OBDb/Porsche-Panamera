@@ -4,29 +4,5 @@ test_cases:
     PANAMERA_SSB_VT: 10.6
   response: 77A04622A0000
 - expected_values:
-    PANAMERA_SSB_VT: 12.8
-  response: 77A04622A0016
-- expected_values:
-    PANAMERA_SSB_VT: 12.9
-  response: 77A04622A0017
-- expected_values:
-    PANAMERA_SSB_VT: 13
-  response: 77A04622A0018
-- expected_values:
-    PANAMERA_SSB_VT: 13.1
-  response: 77A04622A0019
-- expected_values:
-    PANAMERA_SSB_VT: 13.2
-  response: 77A04622A001A
-- expected_values:
-    PANAMERA_SSB_VT: 13.3
-  response: 77A04622A001B
-- expected_values:
-    PANAMERA_SSB_VT: 13.5
-  response: 77A04622A001D
-- expected_values:
-    PANAMERA_SSB_VT: 15.2
-  response: 77A04622A002E
-- expected_values:
-    PANAMERA_SSB_VT: 15.3
-  response: 77A04622A002F
+    PANAMERA_SSB_VT: 15.5
+  response: 77A04622A0031

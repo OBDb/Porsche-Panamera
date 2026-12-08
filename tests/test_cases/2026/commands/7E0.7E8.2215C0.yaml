@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PANAMERA_IAT_RAW: 27.7
   response: 7E8056215C00BC0
+- expected_values:
+    PANAMERA_IAT_RAW: 39.1
+  response: 7E8056215C00C32

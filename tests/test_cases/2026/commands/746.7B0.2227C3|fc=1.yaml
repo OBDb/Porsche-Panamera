@@ -1,6 +1,11 @@
 command_id: 746.7B0.2227C3|fc=1
 test_cases:
 - expected_values:
+    PANAMERA_HVAC_OUTSIDE_HUM: 75
+  response: |-
+    7B0100C6227C3001700
+    7B021DA013B009600AA
+- expected_values:
     PANAMERA_HVAC_OUTSIDE_HUM: 2
   response: |-
     7B0100C6227C3007501

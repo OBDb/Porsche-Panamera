@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PANAMERA_TCM_DRAG_TQ: 2636
   response: 7E9056210210A4C
+- expected_values:
+    PANAMERA_TCM_DRAG_TQ: 2705
+  response: 7E9056210210A91

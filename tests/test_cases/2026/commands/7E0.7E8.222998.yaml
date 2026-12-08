@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PANAMERA_MANUAL_ENG_STARTS: 322
   response: '7E8056229980142'
+- expected_values:
+    PANAMERA_MANUAL_ENG_STARTS: 323
+  response: '7E8056229980143'

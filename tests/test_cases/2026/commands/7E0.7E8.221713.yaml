@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221713
 test_cases:
 - expected_values:
-    PANAMERA_TOT_MASS_GASOLINE: 26.32492
-  response: 7E80562171304D2
+    PANAMERA_TOT_MASS_GASOLINE: 22.03699
+  response: '7E8056217130409'
 - expected_values:
     PANAMERA_TOT_MASS_GASOLINE: 32.91682
   response: '7E8056217130607'

@@ -4,11 +4,11 @@ test_cases:
     PANAMERA_EXH_GAS_T: 345.7
   response: 7E80562F43C0F11
 - expected_values:
+    PANAMERA_EXH_GAS_T: 420.7
+  response: 7E80562F43C11FF
+- expected_values:
     PANAMERA_EXH_GAS_T: 600.2
   response: 7E80562F43C1902
-- expected_values:
-    PANAMERA_EXH_GAS_T: 701.8
-  response: 7E80562F43C1CFA
 - expected_values:
     PANAMERA_EXH_GAS_T: 817.4
   response: 7E80562F43C217E
