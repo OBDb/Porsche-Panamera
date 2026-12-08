@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PANAMERA_ACCEL_PEDAL_TQ_LIM: 0
   response: '7E8056210590000'
+- expected_values:
+    PANAMERA_ACCEL_PEDAL_TQ_LIM: 24.7
+  response: 7E80562105900F7
+- expected_values:
+    PANAMERA_ACCEL_PEDAL_TQ_LIM: 412.9
+  response: '7E8056210591021'

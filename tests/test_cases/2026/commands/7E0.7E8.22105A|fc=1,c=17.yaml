@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.22105A|fc=1,c=17
 test_cases:
 - expected_values:
-    PANAMERA_BATTERY_V: 12180
-  response: 7E80562105A0261
+    PANAMERA_BATTERY_V: 11960
+  response: 7E80562105A0256
 - expected_values:
-    PANAMERA_BATTERY_V: 12320
-  response: 7E80562105A0268
-- expected_values:
-    PANAMERA_BATTERY_V: 12360
-  response: 7E80562105A026A
+    PANAMERA_BATTERY_V: 14920
+  response: 7E80562105A02EA

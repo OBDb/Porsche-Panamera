@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.221010|fc=1,c=17
 test_cases:
 - expected_values:
+    PANAMERA_ENGINE_TORQUE: 41.9
+  response: 7E80562101001A3
+- expected_values:
     PANAMERA_ENGINE_TORQUE: 47
   response: 7E80562101001D6
 - expected_values:
     PANAMERA_ENGINE_TORQUE: 48.3
   response: 7E80562101001E3
+- expected_values:
+    PANAMERA_ENGINE_TORQUE: 282.7
+  response: 7E8056210100B0B

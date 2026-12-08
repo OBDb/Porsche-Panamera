@@ -1,26 +1,8 @@
 command_id: 7E0.7E8.2215C0
 test_cases:
 - expected_values:
-    PANAMERA_IAT_RAW: 10
-  response: 7E8056215C00B0F
+    PANAMERA_IAT_RAW: 8.5
+  response: 7E8056215C00B00
 - expected_values:
-    PANAMERA_IAT_RAW: 12.9
-  response: 7E8056215C00B2C
-- expected_values:
-    PANAMERA_IAT_RAW: 13.9
-  response: 7E8056215C00B36
-- expected_values:
-    PANAMERA_IAT_RAW: 14.4
-  response: 7E8056215C00B3B
-- expected_values:
-    PANAMERA_IAT_RAW: 14.6
-  response: 7E8056215C00B3D
-- expected_values:
-    PANAMERA_IAT_RAW: 14.9
-  response: 7E8056215C00B40
-- expected_values:
-    PANAMERA_IAT_RAW: 15.4
-  response: 7E8056215C00B45
-- expected_values:
-    PANAMERA_IAT_RAW: 15.6
-  response: 7E8056215C00B47
+    PANAMERA_IAT_RAW: 27.7
+  response: 7E8056215C00BC0

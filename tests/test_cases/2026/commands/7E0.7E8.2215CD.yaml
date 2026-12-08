@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2215CD
 test_cases:
 - expected_values:
+    PANAMERA_ECT_RADIATOR_OUTLET_V_1: 7.6
+  response: 7E8056215CD0AF7
+- expected_values:
+    PANAMERA_ECT_RADIATOR_OUTLET_V_1: 8.3
+  response: 7E8056215CD0AFE
+- expected_values:
     PANAMERA_ECT_RADIATOR_OUTLET_V_1: 8.5
   response: 7E8056215CD0B00
-- expected_values:
-    PANAMERA_ECT_RADIATOR_OUTLET_V_1: 8.6
-  response: 7E8056215CD0B01
-- expected_values:
-    PANAMERA_ECT_RADIATOR_OUTLET_V_1: 8.7
-  response: 7E8056215CD0B02

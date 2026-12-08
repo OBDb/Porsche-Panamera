@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_TIME_SINCE_RESET: 0
   response: 7E90462103B00
+- expected_values:
+    PANAMERA_TIME_SINCE_RESET: 120
+  response: 7E90462103B04

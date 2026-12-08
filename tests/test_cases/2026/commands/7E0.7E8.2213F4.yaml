@@ -2,4 +2,10 @@ command_id: 7E0.7E8.2213F4
 test_cases:
 - expected_values:
     PANAMERA_IGA_CYL_KNK_2: 0
+  response: 7E8056213F48083
+- expected_values:
+    PANAMERA_IGA_CYL_KNK_2: 0
   response: 7E8056213F48088
+- expected_values:
+    PANAMERA_IGA_CYL_KNK_2: 0
+  response: 7E8056213F480B2

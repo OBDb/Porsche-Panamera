@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2251D8
 test_cases:
 - expected_values:
+    PANAMERA_TANK_FILL_LEVEL: 1075.2
+  response: 7E8056251D82A00
+- expected_values:
     PANAMERA_TANK_FILL_LEVEL: 2329.6
   response: 7E8056251D85B00

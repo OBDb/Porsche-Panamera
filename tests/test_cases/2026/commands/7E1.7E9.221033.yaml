@@ -1,5 +1,8 @@
 command_id: 7E1.7E9.221033
 test_cases:
 - expected_values:
+    PANAMERA_TIME_SINCE_SHIFT: 270
+  response: 7E90562103309AF
+- expected_values:
     PANAMERA_TIME_SINCE_SHIFT: 990
   response: '7E9056210332134'

@@ -4,8 +4,8 @@ test_cases:
     PANAMERA_GEN_CURRENT: 9
   response: 77A05622A1C0000
 - expected_values:
-    PANAMERA_GEN_CURRENT: 43.6
-  response: 77A05622A1C015A
-- expected_values:
     PANAMERA_GEN_CURRENT: 55.6
   response: 77A05622A1C01D2
+- expected_values:
+    PANAMERA_GEN_CURRENT: 88.7
+  response: 77A05622A1C031D

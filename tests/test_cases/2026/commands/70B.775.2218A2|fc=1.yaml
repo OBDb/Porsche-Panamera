@@ -11,11 +11,6 @@ test_cases:
     775100C6218A2276BD8
     7752190208D3F8000CC
 - expected_values:
-    PANAMERA_TP_RL: 3.55
-  response: |-
-    775100C6218A2276BD8
-    7752190208E418000CC
-- expected_values:
     PANAMERA_TP_RL: 3.575
   response: |-
     775100C6218A2276BD8
@@ -30,3 +25,13 @@ test_cases:
   response: |-
     775100C6218A2276BD8
     775219020FFA78000CC
+- expected_values:
+    PANAMERA_TP_RL: 3.275
+  response: |-
+    775100C6218A2279106
+    77521B020832E8036CC
+- expected_values:
+    PANAMERA_TP_RL: 3.325
+  response: |-
+    775100C6218A2279106
+    77521B02085308036CC

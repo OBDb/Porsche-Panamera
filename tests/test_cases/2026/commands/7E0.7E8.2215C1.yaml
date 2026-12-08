@@ -1,17 +1,11 @@
 command_id: 7E0.7E8.2215C1
 test_cases:
 - expected_values:
-    PANAMERA_IAT_BEFORE_THROTTLE: -39.75
-  response: 7E8056215C10B0C
+    PANAMERA_IAT_BEFORE_THROTTLE: -40.5
+  response: 7E8056215C10AFB
+- expected_values:
+    PANAMERA_IAT_BEFORE_THROTTLE: -40.5
+  response: 7E8056215C10AFF
 - expected_values:
     PANAMERA_IAT_BEFORE_THROTTLE: -39.75
-  response: 7E8056215C10B0D
-- expected_values:
-    PANAMERA_IAT_BEFORE_THROTTLE: -39.75
-  response: 7E8056215C10B0F
-- expected_values:
-    PANAMERA_IAT_BEFORE_THROTTLE: -39.75
-  response: 7E8056215C10B10
-- expected_values:
-    PANAMERA_IAT_BEFORE_THROTTLE: -39.75
-  response: 7E8056215C10B11
+  response: 7E8056215C10B00

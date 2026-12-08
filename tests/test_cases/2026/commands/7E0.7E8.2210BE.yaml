@@ -4,26 +4,5 @@ test_cases:
     PANAMERA_REQ_TQ_AMOUNT: 0
   response: 7E8056210BE0000
 - expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 0.4
-  response: 7E8056210BE0004
-- expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 14.4
-  response: 7E8056210BE0090
-- expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 15
-  response: 7E8056210BE0096
-- expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 15.3
-  response: 7E8056210BE0099
-- expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 15.4
-  response: 7E8056210BE009A
-- expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 15.6
-  response: 7E8056210BE009C
-- expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 15.7
-  response: 7E8056210BE009D
-- expected_values:
-    PANAMERA_REQ_TQ_AMOUNT: 15.9
-  response: 7E8056210BE009F
+    PANAMERA_REQ_TQ_AMOUNT: 23.2
+  response: 7E8056210BE00E8

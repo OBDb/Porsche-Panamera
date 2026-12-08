@@ -1,17 +1,11 @@
 command_id: 7E0.7E8.22201E
 test_cases:
 - expected_values:
-    PANAMERA_CAM_ADJ_INT_ACT: 73.1
-  response: 7E80562201E02DB
+    PANAMERA_CAM_ADJ_INT_ACT: 0.7
+  response: 7E80562201E0007
 - expected_values:
-    PANAMERA_CAM_ADJ_INT_ACT: 73.9
-  response: 7E80562201E02E3
+    PANAMERA_CAM_ADJ_INT_ACT: 76.7
+  response: 7E80562201E02FF
 - expected_values:
-    PANAMERA_CAM_ADJ_INT_ACT: 74.2
-  response: 7E80562201E02E6
-- expected_values:
-    PANAMERA_CAM_ADJ_INT_ACT: 75.1
-  response: 7E80562201E02EF
-- expected_values:
-    PANAMERA_CAM_ADJ_INT_ACT: 75.2
-  response: 7E80562201E02F0
+    PANAMERA_CAM_ADJ_INT_ACT: -24.3
+  response: 7E80562201EFF0D

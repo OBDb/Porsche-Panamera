@@ -1,29 +1,11 @@
 command_id: 7E0.7E8.2211C9
 test_cases:
 - expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 3.5
-  response: 7E8056211C90023
+    PANAMERA_FUEL_PMP_ADPT: 0.2
+  response: 7E8056211C90002
 - expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 4.4
-  response: 7E8056211C9002C
+    PANAMERA_FUEL_PMP_ADPT: -3.8
+  response: 7E8056211C9FFDA
 - expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 5.3
-  response: 7E8056211C90035
-- expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 6.3
-  response: 7E8056211C9003F
-- expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 7.3
-  response: 7E8056211C90049
-- expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 9.1
-  response: 7E8056211C9005B
-- expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 9.9
-  response: 7E8056211C90063
-- expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 12
-  response: 7E8056211C90078
-- expected_values:
-    PANAMERA_FUEL_PMP_ADPT: 14.9
-  response: 7E8056211C90095
+    PANAMERA_FUEL_PMP_ADPT: -0.1
+  response: 7E8056211C9FFFF

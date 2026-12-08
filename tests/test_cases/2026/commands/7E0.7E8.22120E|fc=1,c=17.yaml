@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PANAMERA_KNOCK_SNS_C1_V_MS: 0.01453
   response: 7E80762120E00004A69
+- expected_values:
+    PANAMERA_KNOCK_SNS_C1_V_MS: 0.01826
+  response: 7E80762120E00005D81
+- expected_values:
+    PANAMERA_KNOCK_SNS_C1_V_MS: 0.10174
+  response: 7E80762120E000208EE

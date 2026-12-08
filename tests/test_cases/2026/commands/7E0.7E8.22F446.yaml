@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.22F446
 test_cases:
 - expected_values:
+    PANAMERA_AAT_V4: 7
+  response: 7E80462F4462F
+- expected_values:
+    PANAMERA_AAT_V4: 8
+  response: 7E80462F44630
+- expected_values:
     PANAMERA_AAT_V4: 9
   response: 7E80462F44631
+- expected_values:
+    PANAMERA_AAT_V4: 10
+  response: 7E80462F44632
+- expected_values:
+    PANAMERA_AAT_V4: 11
+  response: 7E80462F44633

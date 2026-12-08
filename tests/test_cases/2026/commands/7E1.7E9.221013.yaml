@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_CURRENT_TYPE_DRIVER: 1911
   response: 7E90662101307773C
+- expected_values:
+    PANAMERA_CURRENT_TYPE_DRIVER: 1991
+  response: 7E90662101307C778

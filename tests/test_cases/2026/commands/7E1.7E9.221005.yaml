@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PANAMERA_VSS_ESP: 125.22
   response: 7E90562100530EA
+- expected_values:
+    PANAMERA_VSS_ESP: 127.46
+  response: 7E90562100531CA
+- expected_values:
+    PANAMERA_VSS_ESP: 129.66
+  response: 7E90562100532A6
