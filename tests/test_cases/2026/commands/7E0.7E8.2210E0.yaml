@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PANAMERA_ODO_2_V2: 1251
   response: 7E8076210E0000004E3
+- expected_values:
+    PANAMERA_ODO_2_V2: 3911
+  response: 7E8076210E000000F47

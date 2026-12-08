@@ -1,23 +1,14 @@
 command_id: 7E0.7E8.22F43C
 test_cases:
 - expected_values:
-    PANAMERA_EXH_GAS_T: 428.3
-  response: 7E80562F43C124B
+    PANAMERA_EXH_GAS_T: 345.7
+  response: 7E80562F43C0F11
 - expected_values:
-    PANAMERA_EXH_GAS_T: 451.6
-  response: 7E80562F43C1334
+    PANAMERA_EXH_GAS_T: 600.2
+  response: 7E80562F43C1902
 - expected_values:
-    PANAMERA_EXH_GAS_T: 475.2
-  response: 7E80562F43C1420
+    PANAMERA_EXH_GAS_T: 701.8
+  response: 7E80562F43C1CFA
 - expected_values:
-    PANAMERA_EXH_GAS_T: 501.1
-  response: 7E80562F43C1523
-- expected_values:
-    PANAMERA_EXH_GAS_T: 536.8
-  response: 7E80562F43C1688
-- expected_values:
-    PANAMERA_EXH_GAS_T: 609.8
-  response: 7E80562F43C1962
-- expected_values:
-    PANAMERA_EXH_GAS_T: 693.1
-  response: 7E80562F43C1CA3
+    PANAMERA_EXH_GAS_T: 817.4
+  response: 7E80562F43C217E

@@ -4,5 +4,5 @@ test_cases:
     PANAMERA_CLR_DIST: 1018
   response: 7E80562F43103FA
 - expected_values:
-    PANAMERA_CLR_DIST: 1192
-  response: 7E80562F43104A8
+    PANAMERA_CLR_DIST: 3843
+  response: 7E80562F4310F03

@@ -25,3 +25,13 @@ test_cases:
   response: |-
     775100C6218A1276BE9
     77521A920FFA78800CC
+- expected_values:
+    PANAMERA_TP_FL: 3.575
+  response: |-
+    775100C6218A1279100
+    775211C208F338836CC
+- expected_values:
+    PANAMERA_TP_FL: 3.6
+  response: |-
+    775100C6218A1279100
+    775211C2090338836CC

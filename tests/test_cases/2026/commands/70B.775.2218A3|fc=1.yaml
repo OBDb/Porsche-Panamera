@@ -30,3 +30,8 @@ test_cases:
   response: |-
     775100C6218A3276BE9
     775211A20FFA78000CC
+- expected_values:
+    PANAMERA_TP_RR: 3.3
+  response: |-
+    775100C6218A32790FF
+    77521C52084318036CC

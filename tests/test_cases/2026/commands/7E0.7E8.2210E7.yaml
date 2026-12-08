@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_KNOCK_RETARD_5: 0
   response: 7E8046210E700
+- expected_values:
+    PANAMERA_KNOCK_RETARD_5: -0.75
+  response: 7E8046210E7FF

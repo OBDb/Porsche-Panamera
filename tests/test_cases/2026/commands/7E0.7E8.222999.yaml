@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_AUTOMATIC_ENG_STARTS: 1030
   response: '7E8056229990406'
+- expected_values:
+    PANAMERA_AUTOMATIC_ENG_STARTS: 1031
+  response: '7E8056229990407'

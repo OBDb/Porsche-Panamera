@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.221134
 test_cases:
 - expected_values:
+    PANAMERA_SEG_AD_MMV_ER_MID_2: 0.66901
+  response: 7E8056211340AF6
+- expected_values:
     PANAMERA_SEG_AD_MMV_ER_MID_2: 0.67067
   response: 7E8056211340AFD
+- expected_values:
+    PANAMERA_SEG_AD_MMV_ER_MID_2: 0.67258
+  response: 7E8056211340B05

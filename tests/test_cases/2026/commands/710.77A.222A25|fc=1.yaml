@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_BAT_INTERNAL_RES_RAW: 3.6
   response: 77A04622A2512
+- expected_values:
+    PANAMERA_BAT_INTERNAL_RES_RAW: 3.8
+  response: 77A04622A2513

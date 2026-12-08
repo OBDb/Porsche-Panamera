@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     PANAMERA_RAT_EVAPORATED_FUEL_MAX: 0.00781
   response: '7E80462171201'
+- expected_values:
+    PANAMERA_RAT_EVAPORATED_FUEL_MAX: 0.01562
+  response: '7E80462171202'
+- expected_values:
+    PANAMERA_RAT_EVAPORATED_FUEL_MAX: 0.02344
+  response: '7E80462171203'
+- expected_values:
+    PANAMERA_RAT_EVAPORATED_FUEL_MAX: 0.03125
+  response: '7E80462171204'
+- expected_values:
+    PANAMERA_RAT_EVAPORATED_FUEL_MAX: 0.03906
+  response: '7E80462171205'
+- expected_values:
+    PANAMERA_RAT_EVAPORATED_FUEL_MAX: 0.05468
+  response: '7E80462171207'
+- expected_values:
+    PANAMERA_RAT_EVAPORATED_FUEL_MAX: 0.06249
+  response: '7E80462171208'

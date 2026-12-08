@@ -4,11 +4,11 @@ test_cases:
     PANAMERA_CYL_HEAD_T: 55.7
   response: 7E8056210650B31
 - expected_values:
-    PANAMERA_CYL_HEAD_T: 98.9
-  response: 7E8056210650C21
+    PANAMERA_CYL_HEAD_T: 136.7
+  response: 7E8056210650CF3
 - expected_values:
-    PANAMERA_CYL_HEAD_T: 126.8
-  response: 7E8056210650CBC
+    PANAMERA_CYL_HEAD_T: 140.66
+  response: 7E8056210650D09
 - expected_values:
-    PANAMERA_CYL_HEAD_T: 152.54
-  response: 7E8056210650D4B
+    PANAMERA_CYL_HEAD_T: 195.56
+  response: 7E8056210650E3A

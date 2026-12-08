@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_ACCEL_PEDAL_POS_2: 14.90196
   response: 7E80462F44A26
+- expected_values:
+    PANAMERA_ACCEL_PEDAL_POS_2: 47.84314
+  response: 7E80462F44A7A

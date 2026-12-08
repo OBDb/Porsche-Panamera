@@ -4,23 +4,5 @@ test_cases:
     PANAMERA_FUEL_T: 12
   response: 7E80462128A50
 - expected_values:
-    PANAMERA_FUEL_T: 13.5
-  response: 7E80462128A52
-- expected_values:
-    PANAMERA_FUEL_T: 16.5
-  response: 7E80462128A56
-- expected_values:
-    PANAMERA_FUEL_T: 19.5
-  response: 7E80462128A5A
-- expected_values:
-    PANAMERA_FUEL_T: 21.75
-  response: 7E80462128A5D
-- expected_values:
-    PANAMERA_FUEL_T: 27
-  response: 7E80462128A64
-- expected_values:
-    PANAMERA_FUEL_T: 31.5
-  response: 7E80462128A6A
-- expected_values:
-    PANAMERA_FUEL_T: 35.25
-  response: 7E80462128A6F
+    PANAMERA_FUEL_T: 88.5
+  response: 7E80462128AB6

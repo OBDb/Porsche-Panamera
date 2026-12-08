@@ -4,26 +4,11 @@ test_cases:
     PANAMERA_LOW_FUEL_P_CMD: 554
   response: 7E8056211CE15A4
 - expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 564.2
-  response: 7E8056211CE160A
+    PANAMERA_LOW_FUEL_P_CMD: 562.8
+  response: 7E8056211CE15FC
 - expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 565
-  response: 7E8056211CE1612
+    PANAMERA_LOW_FUEL_P_CMD: 640.4
+  response: 7E8056211CE1904
 - expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 565.5
-  response: 7E8056211CE1617
-- expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 566.5
-  response: 7E8056211CE1621
-- expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 567.2
-  response: 7E8056211CE1628
-- expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 569
-  response: 7E8056211CE163A
-- expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 570.5
-  response: 7E8056211CE1649
-- expected_values:
-    PANAMERA_LOW_FUEL_P_CMD: 571.7
-  response: 7E8056211CE1655
+    PANAMERA_LOW_FUEL_P_CMD: 696
+  response: 7E8056211CE1B30

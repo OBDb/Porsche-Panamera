@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_TCM_TQ_LOSSES: 498
   response: 7E90562102201F2
+- expected_values:
+    PANAMERA_TCM_TQ_LOSSES: 2631
+  response: 7E9056210220A47

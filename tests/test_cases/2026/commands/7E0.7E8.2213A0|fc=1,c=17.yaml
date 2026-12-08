@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PANAMERA_COOLANT_T_MODELED_VALUE: 2922
   response: 7E8056213A00B6A
+- expected_values:
+    PANAMERA_COOLANT_T_MODELED_VALUE: 3209
+  response: 7E8056213A00C89
+- expected_values:
+    PANAMERA_COOLANT_T_MODELED_VALUE: 3530
+  response: 7E8056213A00DCA

@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.221644
 test_cases:
 - expected_values:
-    PANAMERA_LATERAL_ACCEL: 0.01
-  response: '7E8056216440001'
+    PANAMERA_LATERAL_ACCEL: 0
+  response: '7E8056216440000'
+- expected_values:
+    PANAMERA_LATERAL_ACCEL: -0.16
+  response: 7E805621644FFF0
+- expected_values:
+    PANAMERA_LATERAL_ACCEL: -0.01
+  response: 7E805621644FFFF

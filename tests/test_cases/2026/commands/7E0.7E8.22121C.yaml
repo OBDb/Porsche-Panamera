@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.22121C
 test_cases:
 - expected_values:
-    PANAMERA_AIR_FILLING: 19.28947
-  response: 7E80562121C0337
+    PANAMERA_AIR_FILLING: 14.50812
+  response: 7E80562121C026B
 - expected_values:
-    PANAMERA_AIR_FILLING: 19.80511
-  response: 7E80562121C034D
+    PANAMERA_AIR_FILLING: 18.02382
+  response: 7E80562121C0301
 - expected_values:
-    PANAMERA_AIR_FILLING: 20.03949
-  response: 7E80562121C0357
+    PANAMERA_AIR_FILLING: 23.88332
+  response: 7E80562121C03FB
 - expected_values:
-    PANAMERA_AIR_FILLING: 20.1098
-  response: 7E80562121C035A
-- expected_values:
-    PANAMERA_AIR_FILLING: 20.27387
-  response: 7E80562121C0361
-- expected_values:
-    PANAMERA_AIR_FILLING: 20.93013
-  response: 7E80562121C037D
-- expected_values:
-    PANAMERA_AIR_FILLING: 21.04732
-  response: 7E80562121C0382
-- expected_values:
-    PANAMERA_AIR_FILLING: 22.14891
-  response: 7E80562121C03B1
-- expected_values:
-    PANAMERA_AIR_FILLING: 52.57143
-  response: 7E80562121C08C3
+    PANAMERA_AIR_FILLING: 100
+  response: 7E80562121C1B7E

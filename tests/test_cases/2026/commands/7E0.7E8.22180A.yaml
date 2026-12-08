@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     PANAMERA_FUEL_RATE_DIFF_INJ: 0
   response: 7E80562180A0000
+- expected_values:
+    PANAMERA_FUEL_RATE_DIFF_INJ: -5.00775
+  response: 7E80562180AFAFE
+- expected_values:
+    PANAMERA_FUEL_RATE_DIFF_INJ: -4.89837
+  response: 7E80562180AFB1A

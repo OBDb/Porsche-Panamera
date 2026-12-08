@@ -1,26 +1,11 @@
 command_id: 7E0.7E8.221519
 test_cases:
 - expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.02
-  response: '7E8056215190002'
+    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.01
+  response: '7E8056215190001'
 - expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.11
-  response: 7E805621519000B
+    PANAMERA_FUEL_CONS_ACT_DRIVE: 2.49
+  response: 7E80562151900F9
 - expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.14
-  response: 7E805621519000E
-- expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.16
-  response: '7E8056215190010'
-- expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.17
-  response: '7E8056215190011'
-- expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.18
-  response: '7E8056215190012'
-- expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.19
-  response: '7E8056215190013'
-- expected_values:
-    PANAMERA_FUEL_CONS_ACT_DRIVE: 0.21
-  response: '7E8056215190015'
+    PANAMERA_FUEL_CONS_ACT_DRIVE: 2.57
+  response: '7E8056215190101'

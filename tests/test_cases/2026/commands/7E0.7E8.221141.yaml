@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.221141
 test_cases:
 - expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: 7.53311
-  response: 7E8056211417B6C
-- expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: 7.80849
-  response: 7E8056211417FEF
+    PANAMERA_SEG_AD_MMV_ER_L_3: 6.75562
+  response: 7E8056211416EAF
 - expected_values:
     PANAMERA_SEG_AD_MMV_ER_L_3: -7.8125
   response: '7E8056211418000'
 - expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: -7.80372
-  response: '7E8056211418025'
+    PANAMERA_SEG_AD_MMV_ER_L_3: -7.62967
+  response: 7E80562114182FF
 - expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: -7.79776
-  response: 7E805621141803E
-- expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: -7.79513
-  response: '7E8056211418049'
-- expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: -7.79132
-  response: '7E8056211418059'
-- expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: -7.7875
-  response: '7E8056211418069'
-- expected_values:
-    PANAMERA_SEG_AD_MMV_ER_L_3: -7.70263
-  response: 7E80562114181CD
+    PANAMERA_SEG_AD_MMV_ER_L_3: -7.41724
+  response: 7E805621141867A
