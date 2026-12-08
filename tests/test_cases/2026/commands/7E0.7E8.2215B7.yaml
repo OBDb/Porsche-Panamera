@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2215B7
+test_cases:
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 51.38
+  response: 7E8056215B70B19
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 52.82
+  response: 7E8056215B70B21
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 63.26
+  response: 7E8056215B70B5B
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 70.1
+  response: 7E8056215B70B81
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 72.98
+  response: 7E8056215B70B91
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 76.04
+  response: 7E8056215B70BA2
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 79.1
+  response: 7E8056215B70BB3
+- expected_values:
+    PANAMERA_ENG_OIL_SUMP_T: 81.98
+  response: 7E8056215B70BC3

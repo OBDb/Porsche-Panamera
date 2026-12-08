@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211DF
+test_cases:
+- expected_values:
+    PANAMERA_POWERTRAIN_OVERALL: 20.08
+  response: 7E8056211DF07D8

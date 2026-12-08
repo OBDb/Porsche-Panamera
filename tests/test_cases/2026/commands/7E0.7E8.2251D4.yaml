@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2251D4
+test_cases:
+- expected_values:
+    PANAMERA_CYL_BLOCK_T_SENS: 45.3
+  response: 7E8056251D40C70
+- expected_values:
+    PANAMERA_CYL_BLOCK_T_SENS: 47.4
+  response: 7E8056251D40C85
+- expected_values:
+    PANAMERA_CYL_BLOCK_T_SENS: 49.7
+  response: 7E8056251D40C9C
+- expected_values:
+    PANAMERA_CYL_BLOCK_T_SENS: 51.7
+  response: 7E8056251D40CB0
+- expected_values:
+    PANAMERA_CYL_BLOCK_T_SENS: 53.5
+  response: 7E8056251D40CC2
+- expected_values:
+    PANAMERA_CYL_BLOCK_T_SENS: 55.4
+  response: 7E8056251D40CD5
+- expected_values:
+    PANAMERA_CYL_BLOCK_T_SENS: 57.6
+  response: 7E8056251D40CEB

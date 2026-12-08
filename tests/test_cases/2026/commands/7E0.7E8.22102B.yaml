@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22102B
+test_cases:
+- expected_values:
+    PANAMERA_ACCEL_PEDAL_SENS_2_V: 374.6
+  response: 7E80562102B0751

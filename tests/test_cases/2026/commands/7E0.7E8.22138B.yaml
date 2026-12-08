@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22138B
+test_cases:
+- expected_values:
+    PANAMERA_IGA_IGC_1: 11.5935
+  response: 7E80562138B7E11
+- expected_values:
+    PANAMERA_IGA_IGC_1: 11.5935
+  response: 7E80562138B7EBE
+- expected_values:
+    PANAMERA_IGA_IGC_1: 11.96825
+  response: 7E80562138B7F69
+- expected_values:
+    PANAMERA_IGA_IGC_1: 12.343
+  response: 7E80562138B8006
+- expected_values:
+    PANAMERA_IGA_IGC_1: 12.343
+  response: 7E80562138B8030
+- expected_values:
+    PANAMERA_IGA_IGC_1: 12.343
+  response: 7E80562138B8045
+- expected_values:
+    PANAMERA_IGA_IGC_1: 12.343
+  response: 7E80562138B805E
+- expected_values:
+    PANAMERA_IGA_IGC_1: 12.343
+  response: 7E80562138B8071

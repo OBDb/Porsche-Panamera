@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221509
+test_cases:
+- expected_values:
+    PANAMERA_AMBIENT_AIR_P: 1002.456
+  response: '7E8056215096468'
+- expected_values:
+    PANAMERA_AMBIENT_AIR_P: 1002.651
+  response: 7E805621509646D

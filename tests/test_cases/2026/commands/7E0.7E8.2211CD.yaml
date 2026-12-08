@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    PANAMERA_TCO_1_SYS: -325
+  response: 7E8056211CDFEBB
+- expected_values:
+    PANAMERA_TCO_1_SYS: -242
+  response: 7E8056211CDFF0E
+- expected_values:
+    PANAMERA_TCO_1_SYS: -234
+  response: 7E8056211CDFF16
+- expected_values:
+    PANAMERA_TCO_1_SYS: -231
+  response: 7E8056211CDFF19
+- expected_values:
+    PANAMERA_TCO_1_SYS: -192
+  response: 7E8056211CDFF40
+- expected_values:
+    PANAMERA_TCO_1_SYS: -181
+  response: 7E8056211CDFF4B
+- expected_values:
+    PANAMERA_TCO_1_SYS: -163
+  response: 7E8056211CDFF5D
+- expected_values:
+    PANAMERA_TCO_1_SYS: -162
+  response: 7E8056211CDFF5E
+- expected_values:
+    PANAMERA_TCO_1_SYS: -119
+  response: 7E8056211CDFF89

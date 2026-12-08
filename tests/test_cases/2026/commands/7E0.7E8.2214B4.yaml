@@ -13,5 +13,8 @@ test_cases:
     PANAMERA_FUEL_LEVEL_INPUT_V1: 43
   response: 7E8056214B410CC
 - expected_values:
+    PANAMERA_FUEL_LEVEL_INPUT_V1: 45
+  response: 7E8056214B41194
+- expected_values:
     PANAMERA_FUEL_LEVEL_INPUT_V1: 69
   response: 7E8056214B41AF4

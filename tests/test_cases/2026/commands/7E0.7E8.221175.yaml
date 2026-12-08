@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221175
+test_cases:
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 90.31224
+  response: 7E80562117500FE
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 1022.59056
+  response: 7E8056211750B3C
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 1232.37096
+  response: 7E8056211750D8A
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 1311.30528
+  response: 7E8056211750E68
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 1526.06352
+  response: 7E80562117510C4
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 1645.88724
+  response: '7E8056211751215'
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 1772.4666
+  response: '7E8056211751379'
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 1899.40152
+  response: 7E80562117514DE
+- expected_values:
+    PANAMERA_INTEGRATED_MASS_AIR: 2037.00324
+  response: '7E8056211751661'

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    PANAMERA_MAF_CMD: 13.2
+  response: 7E8056211AD0084
+- expected_values:
+    PANAMERA_MAF_CMD: 13.4
+  response: 7E8056211AD0086
+- expected_values:
+    PANAMERA_MAF_CMD: 13.6
+  response: 7E8056211AD0088
+- expected_values:
+    PANAMERA_MAF_CMD: 13.7
+  response: 7E8056211AD0089
+- expected_values:
+    PANAMERA_MAF_CMD: 14
+  response: 7E8056211AD008C
+- expected_values:
+    PANAMERA_MAF_CMD: 16
+  response: 7E8056211AD00A0
+- expected_values:
+    PANAMERA_MAF_CMD: 16.7
+  response: 7E8056211AD00A7
+- expected_values:
+    PANAMERA_MAF_CMD: 17.4
+  response: 7E8056211AD00AE
+- expected_values:
+    PANAMERA_MAF_CMD: 79.8
+  response: 7E8056211AD031E

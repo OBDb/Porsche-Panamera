@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221224
+test_cases:
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -5.9
+  response: 7E805621224FFC5
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -5.3
+  response: 7E805621224FFCB
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -4.9
+  response: 7E805621224FFCF
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -4.6
+  response: 7E805621224FFD2
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -4.3
+  response: 7E805621224FFD5
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -3.7
+  response: 7E805621224FFDB
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -1.5
+  response: 7E805621224FFF1
+- expected_values:
+    PANAMERA_TQ_LOSS_ADPT_GEAR: -0.5
+  response: 7E805621224FFFB

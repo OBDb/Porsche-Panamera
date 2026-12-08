@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221633
+test_cases:
+- expected_values:
+    PANAMERA_LONGITUDINAL_ACCEL: -0.149
+  response: 7E805621633FF6B
+- expected_values:
+    PANAMERA_LONGITUDINAL_ACCEL: -0.143
+  response: 7E805621633FF71
+- expected_values:
+    PANAMERA_LONGITUDINAL_ACCEL: -0.14
+  response: 7E805621633FF74
+- expected_values:
+    PANAMERA_LONGITUDINAL_ACCEL: -0.139
+  response: 7E805621633FF75
+- expected_values:
+    PANAMERA_LONGITUDINAL_ACCEL: -0.137
+  response: 7E805621633FF77
+- expected_values:
+    PANAMERA_LONGITUDINAL_ACCEL: -0.131
+  response: 7E805621633FF7D

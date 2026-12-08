@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221005
+test_cases:
+- expected_values:
+    PANAMERA_VSS_ESP: 125.22
+  response: 7E90562100530EA

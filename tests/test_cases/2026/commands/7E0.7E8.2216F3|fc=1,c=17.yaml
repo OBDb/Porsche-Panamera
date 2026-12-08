@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2216F3|fc=1,c=17
+test_cases:
+- expected_values:
+    PANAMERA_CRANKSHAFT_VSS: 730
+  response: 7E8056216F305B4

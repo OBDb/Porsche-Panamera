@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22127D
+test_cases:
+- expected_values:
+    PANAMERA_VARIABLE_VLV_TIM_INT_1_ON: 7.03124
+  response: 7E80562127D0900
+- expected_values:
+    PANAMERA_VARIABLE_VLV_TIM_INT_1_ON: 7.08007
+  response: 7E80562127D0910
+- expected_values:
+    PANAMERA_VARIABLE_VLV_TIM_INT_1_ON: 37.75021
+  response: 7E80562127D3052

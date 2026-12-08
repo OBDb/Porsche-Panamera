@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221063
+test_cases:
+- expected_values:
+    PANAMERA_ENG_OUTLET_ECT_CALC: 13.4
+  response: 7E8056210630B31
+- expected_values:
+    PANAMERA_ENG_OUTLET_ECT_CALC: 28.5
+  response: 7E8056210630BC8
+- expected_values:
+    PANAMERA_ENG_OUTLET_ECT_CALC: 34.5
+  response: 7E8056210630C04

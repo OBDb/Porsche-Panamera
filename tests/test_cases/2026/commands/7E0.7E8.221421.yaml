@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221421
+test_cases:
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 185.5
+  response: 7E80562142111EA
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 430.7
+  response: 7E8056214211B7E
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 454.8
+  response: 7E8056214211C6F
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 482.1
+  response: 7E8056214211D80
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 513.2
+  response: 7E8056214211EB7
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 550.2
+  response: '7E8056214212029'
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 626.7
+  response: '7E8056214212326'
+- expected_values:
+    PANAMERA_EXH_T_BEFORE_CAT: 697.7
+  response: 7E80562142125EC

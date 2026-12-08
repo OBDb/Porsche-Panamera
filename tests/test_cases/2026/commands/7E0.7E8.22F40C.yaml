@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    PANAMERA_RPM: 721
+  response: 7E80562F40C0B44
+- expected_values:
+    PANAMERA_RPM: 722
+  response: 7E80562F40C0B48
+- expected_values:
+    PANAMERA_RPM: 726
+  response: 7E80562F40C0B58
+- expected_values:
+    PANAMERA_RPM: 734.5
+  response: 7E80562F40C0B7A
+- expected_values:
+    PANAMERA_RPM: 739
+  response: 7E80562F40C0B8C
+- expected_values:
+    PANAMERA_RPM: 741
+  response: 7E80562F40C0B94

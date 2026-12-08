@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 40.7
+  response: 7E8056210EB0197
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 41.6
+  response: 7E8056210EB01A0
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 41.8
+  response: 7E8056210EB01A2
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 42.7
+  response: 7E8056210EB01AB
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 42.8
+  response: 7E8056210EB01AC
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 44
+  response: 7E8056210EB01B8
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 69.9
+  response: 7E8056210EB02BB
+- expected_values:
+    PANAMERA_CRANK_ROT_ANG: 120
+  response: 7E8056210EB04B0

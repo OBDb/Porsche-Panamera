@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211D7
+test_cases:
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 7.33
+  response: 7E8056211D73944
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 7.394
+  response: 7E8056211D739C4
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 7.402
+  response: 7E8056211D739D4
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 7.436
+  response: 7E8056211D73A18
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 7.442
+  response: 7E8056211D73A24
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 7.718
+  response: 7E8056211D73C4C
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 7.822
+  response: 7E8056211D73D1C
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 8.482
+  response: 7E8056211D74244
+- expected_values:
+    PANAMERA_HIGH_FUEL_P_CMD: 22.866
+  response: 7E8056211D7B2A4

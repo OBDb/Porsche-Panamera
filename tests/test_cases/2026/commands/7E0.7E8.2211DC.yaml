@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    PANAMERA_MAP_RAW: 337.5
+  response: 7E8056211DC10E0
+- expected_values:
+    PANAMERA_MAP_RAW: 341.40625
+  response: 7E8056211DC1112
+- expected_values:
+    PANAMERA_MAP_RAW: 342.96875
+  response: 7E8056211DC1126
+- expected_values:
+    PANAMERA_MAP_RAW: 343.75
+  response: 7E8056211DC1130
+- expected_values:
+    PANAMERA_MAP_RAW: 345.3125
+  response: 7E8056211DC1144
+- expected_values:
+    PANAMERA_MAP_RAW: 347.65625
+  response: 7E8056211DC1162
+- expected_values:
+    PANAMERA_MAP_RAW: 354.76562
+  response: 7E8056211DC11BD
+- expected_values:
+    PANAMERA_MAP_RAW: 770.07812
+  response: 7E8056211DC2681
