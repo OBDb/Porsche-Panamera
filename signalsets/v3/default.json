@@ -97,7 +97,7 @@
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2AB5"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
     {"id": "PANAMERA_RANGE_TOTAL",   "path": "Trips",   "fmt": {           "len": 16, "max": 2045, "nullmax": 2045, "unit": "kilometers" }, "name": "Range remaining, total",  "suggestedMetric": "fuelRange"},
-    {"id": "PANAMERA_RANGE_EST_CAN", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 2045, "nullmax": 2045, "unit": "kilometers" }, "name": "Estimated reserve range", "suggestedMetric": "electricRange"}
+    {"id": "PANAMERA_RANGE_EST_CAN", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 2045, "nullmax": 2045, "unit": "kilometers" }, "name": "Estimated reserve range"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2AB6"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], "from": 2027 },
   "signals": [
