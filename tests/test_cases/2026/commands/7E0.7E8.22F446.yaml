@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     PANAMERA_AAT_V4: 11
   response: 7E80462F44633
+- expected_values:
+    PANAMERA_AAT_V4: 16
+  response: 7E80462F44638

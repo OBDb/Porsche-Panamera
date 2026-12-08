@@ -4,6 +4,9 @@ test_cases:
     PANAMERA_EOT: 3
   response: 7E8056211BE0003
 - expected_values:
+    PANAMERA_EOT: 7
+  response: 7E8056211BE0007
+- expected_values:
     PANAMERA_EOT: -6
   response: 7E8056211BEFFFA
 - expected_values:

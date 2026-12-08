@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     PANAMERA_EM_RPM_1: 100
   response: '7E8056211510174'
+- expected_values:
+    PANAMERA_EM_RPM_1: 100
+  response: 7E805621151042F

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PANAMERA_EXH_CAM_ADPT_BIAS: 2.46098
   response: 7E80562174A0070
+- expected_values:
+    PANAMERA_EXH_CAM_ADPT_BIAS: 2.48295
+  response: 7E80562174A0071

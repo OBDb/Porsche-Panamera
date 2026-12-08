@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     PANAMERA_COOLANT_T_AT_ENGINE_START: 82
   response: 7E8056212910DDF
+- expected_values:
+    PANAMERA_COOLANT_T_AT_ENGINE_START: 96
+  response: 7E8056212910E6B

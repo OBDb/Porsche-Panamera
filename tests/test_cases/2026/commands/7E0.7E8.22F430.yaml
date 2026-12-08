@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     PANAMERA_WARM_UPS: 37
   response: 7E80462F43025
+- expected_values:
+    PANAMERA_WARM_UPS: 117
+  response: 7E80462F43075

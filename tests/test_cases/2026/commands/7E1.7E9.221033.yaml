@@ -4,5 +4,8 @@ test_cases:
     PANAMERA_TIME_SINCE_SHIFT: 270
   response: 7E90562103309AF
 - expected_values:
+    PANAMERA_TIME_SINCE_SHIFT: 510
+  response: 7E90562103311F2
+- expected_values:
     PANAMERA_TIME_SINCE_SHIFT: 990
   response: '7E9056210332134'

@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     PANAMERA_INJ_1_RAIL_P_2: 0.00295
   response: 7E8056210D6003B
+- expected_values:
+    PANAMERA_INJ_1_RAIL_P_2: 0.00355
+  response: 7E8056210D60047

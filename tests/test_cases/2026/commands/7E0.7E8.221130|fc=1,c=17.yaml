@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PANAMERA_COOLANT_FAN_1_ACTIVATION: 10.15
   response: 7E80562113003F7
+- expected_values:
+    PANAMERA_COOLANT_FAN_1_ACTIVATION: 29.29
+  response: 7E8056211300B71

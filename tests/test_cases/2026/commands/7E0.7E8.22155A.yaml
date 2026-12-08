@@ -4,6 +4,9 @@ test_cases:
     PANAMERA_ENG_TORQUE: 0
   response: 7E80562155A0000
 - expected_values:
+    PANAMERA_ENG_TORQUE: 0.875
+  response: 7E80562155A001C
+- expected_values:
     PANAMERA_ENG_TORQUE: 2.53125
   response: 7E80562155A0051
 - expected_values:
