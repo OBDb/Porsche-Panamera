@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221632
+test_cases:
+- expected_values:
+    PANAMERA_EOT_MEAS: 57.9
+  response: 7E8056216320CEE
+- expected_values:
+    PANAMERA_EOT_MEAS: 62.1
+  response: 7E8056216320D18
+- expected_values:
+    PANAMERA_EOT_MEAS: 64.9
+  response: 7E8056216320D34
+- expected_values:
+    PANAMERA_EOT_MEAS: 68.1
+  response: 7E8056216320D54
+- expected_values:
+    PANAMERA_EOT_MEAS: 71.3
+  response: 7E8056216320D74
+- expected_values:
+    PANAMERA_EOT_MEAS: 74
+  response: 7E8056216320D8F
+- expected_values:
+    PANAMERA_EOT_MEAS: 76.4
+  response: 7E8056216320DA7
+- expected_values:
+    PANAMERA_EOT_MEAS: 77.4
+  response: 7E8056216320DB1

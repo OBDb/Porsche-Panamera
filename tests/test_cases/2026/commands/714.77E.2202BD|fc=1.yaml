@@ -1,0 +1,7 @@
+command_id: 714.77E.2202BD|fc=1
+test_cases:
+- expected_values:
+    PANAMERA_ODO_714: 3944
+  response: |-
+    77E100D6202BD006B11
+    77E21331176000F6800

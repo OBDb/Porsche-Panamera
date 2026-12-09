@@ -1,0 +1,26 @@
+command_id: 710.77A.222A17|fc=1
+test_cases:
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5205.9
+  response: 77A06622A1700135E
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5212.2
+  response: 77A06622A17001364
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5216.4
+  response: 77A06622A17001368
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5221.65
+  response: 77A06622A1700136D
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5225.85
+  response: 77A06622A17001371
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5229
+  response: 77A06622A17001374
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5233.2
+  response: 77A06622A17001378
+- expected_values:
+    PANAMERA_OVERALL_ENERGY: 5236.35
+  response: 77A06622A1700137B
