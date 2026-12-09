@@ -29,7 +29,7 @@ test_cases:
     PANAMERA_TP_RL: 3.275
   response: |-
     775100C6218A2279106
-    77521B020832E8036CC
+    77521B020832D8036CC
 - expected_values:
     PANAMERA_TP_RL: 3.325
   response: |-

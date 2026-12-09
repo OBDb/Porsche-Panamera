@@ -4,8 +4,8 @@ test_cases:
     PANAMERA_EOT_ECM: 16.8
   response: 7E8056211BD0B53
 - expected_values:
-    PANAMERA_EOT_ECM: 57.6
-  response: 7E8056211BD0CEB
+    PANAMERA_EOT_ECM: 59.3
+  response: 7E8056211BD0CFC
 - expected_values:
     PANAMERA_EOT_ECM: 86
   response: 7E8056211BD0E07
