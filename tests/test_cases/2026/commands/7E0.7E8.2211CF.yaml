@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211CF
+test_cases:
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1003.30747
+  response: 7E8056211CF6455
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1003.50278
+  response: 7E8056211CF645A
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1003.61997
+  response: 7E8056211CF645D
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1005.37776
+  response: 7E8056211CF648A
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1005.80744
+  response: 7E8056211CF6495
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1005.8465
+  response: 7E8056211CF6496
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1006.11993
+  response: 7E8056211CF649D
+- expected_values:
+    PANAMERA_BRAKE_BOOSTER_P: 1006.35431
+  response: 7E8056211CF64A3

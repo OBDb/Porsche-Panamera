@@ -1,26 +1,21 @@
 command_id: 710.77A.222AB5|fc=1
 test_cases:
 - expected_values:
+    PANAMERA_RANGE_TOTAL: 335
+  response: |-
+    77A100D622AB5014F01
+    77A214F07FF07FF0000
+- expected_values:
+    PANAMERA_RANGE_TOTAL: 336
+  response: |-
+    77A100D622AB5015001
+    77A215007FF07FF0000
+- expected_values:
     PANAMERA_RANGE_EST_CAN: 0
     PANAMERA_RANGE_TOTAL: 343
   response: |-
     77A100D622AB5015701
     77A2157000000000000
-- expected_values:
-    PANAMERA_RANGE_TOTAL: 343
-  response: |-
-    77A100D622AB5015701
-    77A215707FF07FF0000
-- expected_values:
-    PANAMERA_RANGE_TOTAL: 351
-  response: |-
-    77A100D622AB5015F01
-    77A215F07FF07FF0000
-- expected_values:
-    PANAMERA_RANGE_TOTAL: 352
-  response: |-
-    77A100D622AB5016001
-    77A216007FF07FF0000
 - expected_values:
     PANAMERA_RANGE_TOTAL: 400
   response: |-

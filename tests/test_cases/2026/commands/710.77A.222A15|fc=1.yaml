@@ -1,0 +1,26 @@
+command_id: 710.77A.222A15|fc=1
+test_cases:
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 0
+  response: 77A05622A150000
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 0.6
+  response: 77A05622A15003C
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 1
+  response: 77A05622A150064
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 1.5
+  response: 77A05622A150096
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 1.9
+  response: 77A05622A1500BE
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 2.2
+  response: 77A05622A1500DC
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 2.6
+  response: 77A05622A150104
+- expected_values:
+    PANAMERA_ENERGY_BALANCE_LAST: 2.9
+  response: 77A05622A150122

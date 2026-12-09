@@ -1,0 +1,5 @@
+command_id: 710.77A.222A18|fc=1
+test_cases:
+- expected_values:
+    PANAMERA_ENTIRE_ENERGY: 965.3
+  response: 77A06622A180025B5

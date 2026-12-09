@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2215D4
+test_cases:
+- expected_values:
+    PANAMERA_LAMBDA_OUTPUT: 0.92926
+  response: 7E8056215D476F2
+- expected_values:
+    PANAMERA_LAMBDA_OUTPUT: 0.97632
+  response: 7E8056215D47CF8
+- expected_values:
+    PANAMERA_LAMBDA_OUTPUT: 1
+  response: 7E8056215D48000
+- expected_values:
+    PANAMERA_LAMBDA_OUTPUT: 1.00958
+  response: 7E8056215D4813A
+- expected_values:
+    PANAMERA_LAMBDA_OUTPUT: 1.01523
+  response: 7E8056215D481F3
+- expected_values:
+    PANAMERA_LAMBDA_OUTPUT: 1.0188
+  response: 7E8056215D48268
+- expected_values:
+    PANAMERA_LAMBDA_OUTPUT: 1.03037
+  response: 7E8056215D483E3
