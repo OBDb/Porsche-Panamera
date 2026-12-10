@@ -21,10 +21,10 @@ test_cases:
     775100C6218A0277C22
     775216720FFA78800CC
 - expected_values:
-    PANAMERA_TP_FR: 3.475
+    PANAMERA_TP_FR: 3.45
   response: |-
     775100C6218A0279108
-    775218D208B2E8836CC
+    775218D208A2C8836CC
 - expected_values:
     PANAMERA_TP_FR: 3.6
   response: |-

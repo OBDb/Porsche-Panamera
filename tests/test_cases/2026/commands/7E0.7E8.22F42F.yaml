@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
-    PANAMERA_FLI_INPUT: 37.64706
-  response: 7E80462F42F60
+    PANAMERA_FLI_INPUT: 36.86275
+  response: 7E80462F42F5E
 - expected_values:
     PANAMERA_FLI_INPUT: 51.76471
   response: 7E80462F42F84
