@@ -1,6 +1,34 @@
 command_id: 7E0.0170
 test_cases:
 - expected_values:
+    BP_A_ACT: 97.59375
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 0
+    BP_A_CMD_SUP: 0
+    BP_A_SUP: 0
+    BP_B_ACT: 97.9375
+    BP_B_ACT_SUP: 1
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C41701200000C
+    7E8213300000C3E0000
+- expected_values:
+    BP_A_ACT: 98.15625
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 0
+    BP_A_CMD_SUP: 0
+    BP_A_SUP: 0
+    BP_B_ACT: 98.46875
+    BP_B_ACT_SUP: 1
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C41701200000C
+    7E8214500000C4F0000
+- expected_values:
     BP_A_ACT: 98.46875
     BP_A_ACT_SUP: 1
     BP_A_CMD: 0
@@ -43,20 +71,6 @@ test_cases:
     7E8100C41701200000C
     7E8218600000C900000
 - expected_values:
-    BP_A_ACT: 100.75
-    BP_A_ACT_SUP: 1
-    BP_A_CMD: 0
-    BP_A_CMD_SUP: 0
-    BP_A_SUP: 0
-    BP_B_ACT: 100.96875
-    BP_B_ACT_SUP: 1
-    BP_B_CMD: 0
-    BP_B_CMD_SUP: 0
-    BP_B_SUP: 0
-  response: |-
-    7E8100C41701200000C
-    7E8219800000C9F0000
-- expected_values:
     BP_A_ACT: 103.5
     BP_A_ACT_SUP: 1
     BP_A_CMD: 0
@@ -85,19 +99,19 @@ test_cases:
     7E8100C41701200000D
     7E8210900000D130000
 - expected_values:
-    BP_A_ACT: 119.5625
+    BP_A_ACT: 126.125
     BP_A_ACT_SUP: 1
     BP_A_CMD: 0
     BP_A_CMD_SUP: 0
     BP_A_SUP: 0
-    BP_B_ACT: 119.625
+    BP_B_ACT: 126.90625
     BP_B_ACT_SUP: 1
     BP_B_CMD: 0
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    7E8100C41701200000E
-    7E821F200000EF40000
+    7E8100C41701200000F
+    7E821C400000FDD0000
 - expected_values:
     BP_A_ACT: 130.84375
     BP_A_ACT_SUP: 1
@@ -113,16 +127,16 @@ test_cases:
     7E8100C417012000010
     7E8215B000010620000
 - expected_values:
-    BP_A_ACT: 204.8125
+    BP_A_ACT: 200.8125
     BP_A_ACT_SUP: 1
     BP_A_CMD: 0
     BP_A_CMD_SUP: 0
     BP_A_SUP: 0
-    BP_B_ACT: 204.8125
+    BP_B_ACT: 200.90625
     BP_B_ACT_SUP: 1
     BP_B_CMD: 0
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
     7E8100C417012000019
-    7E8219A0000199A0000
+    7E8211A0000191D0000

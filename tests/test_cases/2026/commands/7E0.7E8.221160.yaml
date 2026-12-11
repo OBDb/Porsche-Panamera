@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     PANAMERA_ODO_HD: 3879.611
   response: 7E807621160003B32BB
+- expected_values:
+    PANAMERA_ODO_HD: 3966.831
+  response: 7E807621160003C876F
