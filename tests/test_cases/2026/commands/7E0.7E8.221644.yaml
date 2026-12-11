@@ -4,8 +4,8 @@ test_cases:
     PANAMERA_LATERAL_ACCEL: 0
   response: '7E8056216440000'
 - expected_values:
-    PANAMERA_LATERAL_ACCEL: -0.18
-  response: 7E805621644FFEE
+    PANAMERA_LATERAL_ACCEL: -0.37
+  response: 7E805621644FFDB
 - expected_values:
     PANAMERA_LATERAL_ACCEL: -0.01
   response: 7E805621644FFFF

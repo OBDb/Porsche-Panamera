@@ -4,8 +4,8 @@ test_cases:
     PANAMERA_FUEL_PMP_ADPT: 0.2
   response: 7E8056211C90002
 - expected_values:
-    PANAMERA_FUEL_PMP_ADPT: -3.8
-  response: 7E8056211C9FFDA
+    PANAMERA_FUEL_PMP_ADPT: -5.8
+  response: 7E8056211C9FFC6
 - expected_values:
     PANAMERA_FUEL_PMP_ADPT: -0.1
   response: 7E8056211C9FFFF
